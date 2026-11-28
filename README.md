@@ -8,6 +8,10 @@
 
 ノーツ・イベントの説明欄に現在の配置キーを表示し、未選択時は基本操作を案内します。リアルタイム入力 Ctrl+Alt+R、試し叩き Ctrl+Alt+P、メトロノーム Ctrl+M、ループ Ctrl+Alt+L はキー設定で変更できます。撮影時の爆弾音符は判定位置を通過し、初期フォントは大江戸です（未インストールの場合は代替書体）。
 
+太鼓の達人風の創作譜面づくりを支援する、個人開発の非公式ツールです。太鼓さん次郎・太鼓さん大次郎・TJAPlayer3・OpenTaikoなどで使われるTJA形式の作成・編集を行えます。対応命令はプレイヤーごとに異なります。
+
+[創作譜面・TJA作成の始め方](https://sinty0506.github.io/Tja-editor-releases/about.html)
+
 ## Web版（インストール不要）
 
 [ブラウザーでTja-Editor3を使う](https://sinty0506.github.io/Tja-editor-releases/) / [Tja-Editor3について](https://sinty0506.github.io/Tja-editor-releases/about.html)

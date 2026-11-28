@@ -178,3 +178,5 @@ html.web-app{--palette-width:196px}
 .web-app .web-settings-items>[hidden]{display:none!important}
 
 .web-app .web-about{padding:24px;margin-top:12px}.web-about h1{font-size:28px;margin:4px 0}.web-about-eyebrow,.web-about-note{color:#aabbd2;font-size:12px}.web-about-lead{font-size:18px}.web-about-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}.web-about-features h2{font-size:15px}.web-about-features p,.web-about>p{line-height:1.8}.web-about-links{display:flex;flex-wrap:wrap;gap:12px}.web-about a{color:#8ccfeb}.web-about a:focus-visible{outline:2px solid #8ccfeb;outline-offset:3px}@media(max-width:700px){.web-about-features{grid-template-columns:1fr}}
+
+.web-about-details{margin:16px 0;border-block:1px solid #34445b;padding:8px 0}.web-about-details>summary{cursor:pointer;min-height:44px;display:list-item;align-content:center;color:#a8dcf0;line-height:1.7}.web-about-details>summary:focus-visible{outline:2px solid #8ccfeb;outline-offset:3px}.web-about-details h2{font-size:18px;margin:18px 0 8px}.web-about-details p{line-height:1.8;max-width:78ch}.web-about h1{overflow-wrap:anywhere}
