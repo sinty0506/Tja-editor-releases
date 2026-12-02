@@ -23,7 +23,7 @@ MP4撮影・PNG保存・ローカル動画の読み込み・音源編集・試�
 
 [Windows版の紹介・インストール案内](https://sinty0506.github.io/Tja-editor-releases/desktop.html)
 
-最新のWindows配布版は [20261119-rc1](https://github.com/sinty0506/Tja-editor-releases/releases/tag/windows-20261202-rc1) です。
+最新のWindows配布版は [20261119-rc1](https://github.com/sinty0506/Tja-editor-releases/releases/tag/windows-20261202-rc2) です。
 [Windows x64用ZIPをダウンロード](https://github.com/sinty0506/Tja-editor-releases/releases/latest/download/Tja-Editor3-Windows-x64.zip)（約180.0MB）。
 
 等速化・加減速カーブ・周期スクロール、演出コピー、範囲の変形／反転、プリセット、詳細統計、分岐譜面のPNG出力を収録しています。
@@ -49,3 +49,6 @@ Web版とWindows版の紹介ページはGitHub Pagesで配信しています。�
 
 
 Windows版 2026-12-02：入力遅延20打・BPM範囲測定・書き出し方式選択・設定と編集の改善を反映。揺れ解析と個人利用専用の撮影機能・素材は含みません。
+
+
+Windows版 2026-12-02 rc2：BPM範囲測定に1/2小節を追加。前後の完全な無音カットは新規作成画面と音源編集へ移動しました。
